@@ -83,5 +83,5 @@ sections:
     content: |-
       ## Impressionen
 
-      ## <figure><img src="/media/IMG_9621.jpg" alt="" title="Gruppen- und Begegnungsraum"><figcaption>Gruppen- und Begegnungsraum</figcaption></figure><figure><img src="/media/IMG_9622.jpg" alt="" title="Gruppen- und Begegnungsraum"><figcaption>Gruppen- und Begegnungsraum</figcaption></figure><figure><img src="/media/signal-2026-11-26-075945.jpeg" alt="" title="Schlaf- und Ruheraum"><figcaption>Schlaf- und Ruheraum</figcaption></figure>
+      ## <figure><img src="/media/IMG_9621.jpg" alt="" title="Gruppen- und Begegnungsraum"><figcaption>Gruppen- und Begegnungsraum</figcaption></figure><figure><img src="/media/IMG_9622.jpg" alt="" title="Gruppen- und Begegnungsraums "><figcaption>Gruppen- und Begegnungsraums</figcaption></figure>
 ---

@@ -19,6 +19,10 @@ sections:
       Am **14. Januar 2027** um **15:30 Uhr** laden wir alle interessierten Familien herzlich zu unserer Infoveranstaltung ein. Die Veranstaltung dauert ungefähr eine Stunde. Wir freuen uns auf einen schönen Austausch und ein erstes Kennenlernen im LUMI. 
 
       Anmeldungen bitte per Mail an Anne Martin: [leitung@lumi-tuebingen.de](mailto:leitung@lumi-tuebingen.de)
+  - type: announcement
+    enabled: true
+    title: Advent Advent
+    text: '![](/media/signal-2026-10-17-09-49-01-569.jpg "Advent Advent")'
   - type: textblock
     content: |-
       ### Der Herbst ist da!

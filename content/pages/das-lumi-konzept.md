@@ -83,5 +83,5 @@ sections:
     content: |-
       ## Impressionen
 
-      ##
+      ![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")
 ---

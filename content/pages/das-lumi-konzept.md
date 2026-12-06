@@ -51,8 +51,8 @@ sections:
 
       Dort können Kinder sich bewegen, matschen, werken, beobachten, entdecken und Natur unmittelbar erleben. Auch der Innenraum ist so gestaltet, dass er Orientierung, Geborgenheit und eigenständiges Erkunden unterstützt.
 
-      - Gruppenraum ca. 35 m² 
-      - Schlafraum
+      - Gruppen- und Begegnungsraum ca. 35 m² <figure><img src="/media/IMG_9621.jpg" alt="" title="Gruppen- und Begegnungsraum"><figcaption>Gruppen- und Begegnungsraum</figcaption></figure><figure><img src="/media/IMG_9622.jpg" alt="" title="Gruppen- und Begegnungsraum"><figcaption>Gruppen- und Begegnungsraum</figcaption></figure>
+      - Schlaf- und Ruheraum<figure><img src="/media/signal-2026-11-26-075945.jpeg" alt="" title="Schlaf- und Ruheraum"><figcaption>Schlaf- und Ruheraum</figcaption></figure>
       - Hof mit ca. 600 m² Spielfläche 
       - Küche mit gemeinsame kindgerechtem Esstisch und Alltagserfahrungen 
       - überdachter Außenbereich ca. 50 m²

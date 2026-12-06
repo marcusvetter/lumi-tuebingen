@@ -19,13 +19,8 @@ sections:
       Am **14. Januar 2027** um **15:30 Uhr** laden wir alle interessierten Familien herzlich zu unserer Infoveranstaltung ein. Die Veranstaltung dauert ungefähr eine Stunde. Wir freuen uns auf einen schönen Austausch und ein erstes Kennenlernen im LUMI. 
 
       Anmeldungen bitte per Mail an Anne Martin: [leitung@lumi-tuebingen.de](mailto:leitung@lumi-tuebingen.de)
-  - type: textblock
-    content: |-
-      ### Der Herbst ist da!
-
-      ![Schafe_am_Oesterberg](/media/signal-2026-10-17-09-48-21-814.jpg)
   - type: announcement
-    enabled: true
+    enabled: false
     title: Der Herbst ist da!
     text: '![](/media/signal-2026-10-17-09-48-21-814.jpg)![](/media/signal-2025-11-20-084747.jpeg)'
   - type: announcement

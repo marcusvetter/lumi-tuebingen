@@ -83,5 +83,5 @@ sections:
     content: |-
       ## Impressionen
 
-      ![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")
+      ![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")![](/media/IMG_9622.jpg "Gruppen- und Begegnungsraum")![](/media/signal-2026-11-26-075945.jpeg "Schlaf- und Ruheraum")
 ---

@@ -9,6 +9,22 @@ nav:
 sections:
   - type: textblock
     content: |-
+      ## Das LUMI-Team
+
+      ![Lumi_team](/media/TeamBild_lowRes.jpg "Das Lumi Team")
+
+      Lerne das Team des LUMI kennen:
+
+      - Lisa Rosenkranz
+      - Anne Martin
+      - Christine Böpple
+      - Eve Fiedler
+      - Katrin Irmler
+      - Lydia Schmidt
+      - Ayse Öztürk
+      - Oskar Jassmann
+  - type: textblock
+    content: |-
       ## Pädagogik
 
       Wir sehen Kinder als neugierige, eigenständige und vollwertige Menschen, die ihre Umwelt in ihrem eigenen Tempo erforschen. Unsere Aufgabe ist es, ihnen einen sicheren und verlässlichen Rahmen zu geben, in dem sie sich frei entwickeln können. Freies Spiel, stabile Beziehungen, eine übersichtliche Umgebung und ein achtsamer Alltag bilden dafür die Grundlage. Dabei begleiten wir die Kinder aufmerksam und mit Vertrauen in ihre eigene Aktivität.
@@ -45,6 +61,11 @@ sections:
       Einmal im Jahr führen wir ein ausführliches Entwicklungsgespräch. Wir legen außerdem großen Wert auf kurze Gespräche zwischen Tür und Angel. Bei Bedarf erhöhen wir selbstverständlich die Frequenz der Gespräche.
   - type: textblock
     content: |-
+      ## Verpflegung
+
+      Richard, unser Koch sorgt bei uns für frisch gekochtes, vegetarisches Mittagessen. Dabei achten wir auf Regionalität, Saisonalität und eine ausgewogene Ernährung der Kinder. Darüber hinaus haben die Kinder jederzeit die Möglichkeit, auch zwischendurch zu Trinken und Snacks zu bekommen.
+  - type: textblock
+    content: |-
       ## Räume & Natur
 
       Unsere Einrichtung besteht aus einem Gruppenraum, einer Küche, einem Schlafraum und einem großen Außenbereich. Im Alltag nutzen wir darüberhinaus den benachbarten Hof und unser Gütle am Österberg als wichtige Erfahrungsräume. 
@@ -59,29 +80,5 @@ sections:
       - Gütle am Österberg als weiterer Natur- und Erlebnisort
       - Natur- und Alltagserfahrungen mit Wasser, Erde, Gartenarbeit, Obstbäumen, Insekten und Fahrzeugen
   - type: textblock
-    content: |-
-      ## Verpflegung
-
-      Richard, unser Koch sorgt bei uns für frisch gekochtes, vegetarisches Mittagessen. Dabei achten wir auf Regionalität, Saisonalität und eine ausgewogene Ernährung der Kinder. Darüber hinaus haben die Kinder jederzeit die Möglichkeit, auch zwischendurch zu Trinken und Snacks zu bekommen.
-  - type: textblock
-    content: |-
-      ## Das LUMI-Team
-
-      ![Lumi_team](/media/TeamBild_lowRes.jpg "Das Lumi Team")
-
-      Lerne das Team des LUMI kennen:
-
-      - Lisa Rosenkranz
-      - Anne Martin
-      - Christine Böpple
-      - Eve Fiedler
-      - Katrin Irmler
-      - Lydia Schmidt
-      - Ayse Öztürk
-      - Oskar Jassmann
-  - type: textblock
-    content: |-
-      ## Impressionen
-
-      ![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")![](/media/IMG_9622.jpg "Gruppen- und Begegnungsraum")![](/media/signal-2026-11-26-075945.jpeg "Schlaf- und Ruheraum")
+    content: '![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")![](/media/IMG_9622.jpg "Gruppen- und Begegnungsraum")![](/media/signal-2026-11-26-075945.jpeg "Schlaf- und Ruheraum")'
 ---

@@ -1,8 +1,9 @@
 ---
 order: 1
+active: false
 title: Der Tag im LUMI
 nav:
-  enabled: false
+  show: false
   headline: ''
   subheadline: Unser Tagesablauf & die LUMI Konzeption
   color: blue

@@ -1,8 +1,9 @@
 ---
 order: 9
+active: true
 title: Dein Weg zu uns
 nav:
-  enabled: true
+  show: true
   headline: Dein Weg zu uns
   subheadline: Werde Teil von LUMI
   color: red

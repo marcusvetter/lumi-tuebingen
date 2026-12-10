@@ -54,20 +54,22 @@ interface AnnouncementSection {
 export type Section = MarkdownSection | AnnouncementSection;
 
 export interface NavMeta {
-  /** Pages are published unless an editor explicitly switches them off. */
-  enabled?: boolean;
+  /** Whether the page appears in the navigation bar. Defaults to true. */
+  show?: boolean;
   /** Falls back to the page title when left empty. */
   headline?: string;
-  subheadline: string;
+  subheadline?: string;
   color?: NavColor;
 }
 
 export interface PageContent {
+  /** Pages are published unless an editor explicitly switches them off. */
+  active?: boolean;
   /** Rendered as the page's `<h1>` and used as its document title. */
   title: string;
   /** Position in the navigation bar, maintained by the CMS. */
   order?: number;
-  /** Only pages with a nav block appear in the navigation bar. */
+  /** Pages with a nav block and `show` enabled appear in the navigation bar. */
   nav?: NavMeta;
   sections: Section[];
 }

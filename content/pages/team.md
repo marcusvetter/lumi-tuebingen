@@ -1,8 +1,9 @@
 ---
 order: 3
+active: false
 title: Das LUMI-Team
 nav:
-  enabled: false
+  show: false
   headline: Das LUMI Team
   subheadline: Lerne das Team des LUMI kennen.
   color: orange

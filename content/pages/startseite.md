@@ -1,8 +1,9 @@
 ---
 order: 6
+active: true
 title: Herzlich Willkommen im LUMI - Für einen starken Start ins Leben!
 nav:
-  enabled: true
+  show: true
   headline: Herzlich Willkommen im LUMI
   subheadline: Für einen starken Start ins Leben!
   color: blue

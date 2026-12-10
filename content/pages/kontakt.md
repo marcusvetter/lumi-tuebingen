@@ -1,8 +1,9 @@
 ---
 order: 2
+active: false
 title: Der Weg zu uns
 nav:
-  enabled: false
+  show: false
   headline: ''
   subheadline: Hier erfährst du, wie du Kontakt mit uns aufnehmen kannst.
   color: yellow

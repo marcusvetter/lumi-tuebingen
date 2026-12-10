@@ -16,7 +16,7 @@ export function getPublishedPages(): string[] {
   return getPageSlugs().filter((slug) => {
     const page = getPageContent(slug);
     validatePage(slug, page);
-    return page.nav?.enabled !== false;
+    return page.active !== false;
   });
 }
 
@@ -32,8 +32,10 @@ function validatePage(slug: string, page: PageContent): void {
     return;
   }
 
-  if (!page.nav.subheadline?.trim()) {
-    throw new Error(`Missing required "nav.subheadline" in ${file}.`);
+  if (page.nav.show !== false && !page.nav.subheadline?.trim()) {
+    throw new Error(
+      `Missing required "nav.subheadline" in ${file} because the page is shown in the navigation.`
+    );
   }
 
   if (page.nav.color && !NAV_COLORS.includes(page.nav.color)) {

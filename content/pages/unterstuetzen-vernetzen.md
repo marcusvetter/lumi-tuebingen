@@ -1,8 +1,9 @@
 ---
 order: 10
+active: true
 title: Unterstützen & Vernetzen
 nav:
-  enabled: true
+  show: true
   headline: ''
   subheadline: Wie ihr uns unterstützen könnt
   color: green

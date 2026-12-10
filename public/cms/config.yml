@@ -99,25 +99,27 @@ collections:
       editable: [create]
       pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Bitte nur Kleinbuchstaben, Zahlen und Bindestriche verwenden, z.B. \"ferienbetreuung\"."]
       hint: "Der Name wird zum Dateinamen und damit zur Adresse der Seite, z.B. lumi-tuebingen.de/ferienbetreuung. Nach dem Anlegen kann er nicht mehr geändert werden."
-    # Shown in the list of pages, so editors recognise a page by its title
-    # rather than by the short text below it in the navigation bar.
-    summary: "{{title}}"
+    # The title is followed by an indicator when the page is switched off, so
+    # editors can see at a glance which pages are live.
+    summary: "{{title}}{{active | default('true') | ternary('', ' (deaktiviert)')}}"
     fields:
+      - { label: Seite aktiviert, name: active, widget: boolean, default: true, required: true, hint: "Wenn deaktiviert, ist die Seite nicht erreichbar und erscheint auch nicht in der Navigation." }
+
       - { label: Titel, name: title, widget: string, required: true, hint: "Wird als Überschrift der Seite und im Tab des Browsers verwendet." }
 
       - label: Navigation
         name: nav
         widget: object
-        required: false
-        hint: "Nur ausfüllen, wenn die Seite in der Navigationsbar erscheinen soll. Ohne diesen Block ist die Seite trotzdem unter ihrer Adresse erreichbar. Ist die Seite deaktiviert, verschwindet der Eintrag und die Seite ist nicht mehr erreichbar. Die Reihenfolge der Einträge ergibt sich aus der Reihenfolge der Seiten in dieser Liste."
+        required: true
+        hint: "Einstellungen für den Eintrag in der Navigationsbar. Auch ohne Eintrag ist die Seite unter ihrer Adresse erreichbar. Die Reihenfolge der Einträge ergibt sich aus der Reihenfolge der Seiten in dieser Liste."
         fields:
-          - { label: Aktiviert, name: enabled, widget: boolean, default: true }
+          - { label: In der Navigation anzeigen, name: show, widget: boolean, default: true, required: true, hint: "Wenn deaktiviert, erscheint die Seite nicht in der Navigationsbar, bleibt aber über ihre Adresse erreichbar." }
           - label: Überschrift
             name: headline
             widget: string
             required: false
             hint: "Optional. Leer lassen, um den Titel der Seite zu verwenden."
-          - { label: Unterzeile, name: subheadline, widget: text, required: true }
+          - { label: Unterzeile, name: subheadline, widget: text, required: false, hint: "Wird in der Navigation unter der Überschrift angezeigt." }
           - label: Farbe
             name: color
             widget: select

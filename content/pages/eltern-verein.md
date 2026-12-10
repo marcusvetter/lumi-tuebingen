@@ -1,8 +1,9 @@
 ---
 order: 8
+active: true
 title: Eltern & Verein
 nav:
-  enabled: true
+  show: true
   headline: Eltern & Verein
   subheadline: Die Rolle der Eltern und des Vereins
   color: orange

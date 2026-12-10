@@ -68,12 +68,12 @@ export function getNavItems(): NavItem[] {
     .map((slug) => ({ slug, page: getPageContent(slug) }))
     .sort((a, b) => navOrder(a.page) - navOrder(b.page))
     .flatMap(({ slug, page }) => {
-      if (!page.nav) return [];
+      if (!page.nav || page.nav.show === false) return [];
       return [
         {
           href: `/${slug}`,
           headline: page.nav.headline || page.title,
-          subheadline: page.nav.subheadline,
+          subheadline: page.nav.subheadline ?? "",
           ...NAV_STYLES[page.nav.color ?? "blue"],
         },
       ];

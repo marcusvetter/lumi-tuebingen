@@ -1,8 +1,9 @@
 ---
 order: 7
+active: true
 title: Das LUMI-Konzept
 nav:
-  enabled: true
+  show: true
   headline: Das LUMI-Konzept
   subheadline: Was euch im LUMI erwartet
   color: yellow

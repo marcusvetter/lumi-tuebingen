@@ -1,8 +1,9 @@
 ---
 order: 5
+active: false
 title: Unsere Stellenangebote
 nav:
-  enabled: false
+  show: false
   headline: ''
   subheadline: Werde Teil des LUMI Teams!
   color: red

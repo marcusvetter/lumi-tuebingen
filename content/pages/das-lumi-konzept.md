@@ -82,4 +82,12 @@ sections:
       - Natur- und Alltagserfahrungen mit Wasser, Erde, Gartenarbeit, Obstbäumen, Insekten und Fahrzeugen
   - type: textblock
     content: '![](/media/IMG_9621.jpg "Gruppen- und Begegnungsraum")![](/media/IMG_9622.jpg "Gruppen- und Begegnungsraum")![](/media/signal-2026-11-26-075945.jpeg "Schlaf- und Ruheraum")'
+  - type: carousel
+    images:
+      - image: /media/IMG_9621.jpg
+        alt: ''
+      - image: /media/IMG_9622.jpg
+        alt: ''
+      - image: /media/signal-2026-11-26-075945.jpeg
+        alt: ''
 ---

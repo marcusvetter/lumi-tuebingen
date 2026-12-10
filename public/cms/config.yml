@@ -64,7 +64,7 @@ singletons:
               - { label: Grün, value: green }
               - { label: Rot, value: red }
 
-      - label: Sections
+      - label: Abschnitte
         name: sections
         widget: list
         types:
@@ -101,7 +101,7 @@ singletons:
     fields:
       - { label: Titel, name: title, widget: string, required: true, hint: "Wird als Überschrift der Seite und im Tab des Browsers verwendet." }
 
-      - label: Sections
+      - label: Abschnitte
         name: sections
         widget: list
         types:
@@ -138,7 +138,7 @@ singletons:
     fields:
       - { label: Titel, name: title, widget: string, required: true, hint: "Wird als Überschrift der Seite und im Tab des Browsers verwendet." }
 
-      - label: Sections
+      - label: Abschnitte
         name: sections
         widget: list
         types:
@@ -219,7 +219,7 @@ collections:
               - { label: Grün, value: green }
               - { label: Rot, value: red }
 
-      - label: Sections
+      - label: Abschnitte
         name: sections
         widget: list
         types:

@@ -1,11 +1,29 @@
 <!DOCTYPE html>
-<html>
+<html lang="de">
   <head>
     <meta charset="utf-8" />
     <meta name="robots" content="noindex" />
     <title>LUMI Tuebingen CMS</title>
   </head>
   <body>
+    <script>
+      // The CMS otherwise follows the browser language, so its built-in labels
+      // ("Add", "Save", …) can appear in English next to the German labels from
+      // the configuration. Default to German unless an editor has explicitly
+      // picked another language in the CMS settings.
+      try {
+        const key = "sveltia-cms.prefs";
+        const stored = JSON.parse(localStorage.getItem(key) || "{}");
+        const prefs = stored && typeof stored === "object" ? stored : {};
+
+        if (!prefs.locale || prefs.locale === "auto") {
+          localStorage.setItem(key, JSON.stringify({ ...prefs, locale: "de" }));
+        }
+      } catch {
+        // Local storage may be unavailable (e.g. cookies blocked); the CMS then
+        // falls back to the browser language.
+      }
+    </script>
     <script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
   </body>
 </html>

@@ -30,31 +30,31 @@ const NAV_STYLES: Record<NavColor, NavStyle> = {
   blue: {
     className:
       "link m-1 lg:m-2 p-2 lg:px-5 lg:py-4 border-2 border-lumi-blue rounded-lg hover:bg-lumi-blue hover:text-white transition-transform duration-200 hover:-translate-y-1",
-    activeClassName: "bg-lumi-blue text-white -translate-y-1",
+    activeClassName: "bg-lumi-blue text-white",
     inactiveClassName: "bg-lumi-white translate-y-0",
   },
   yellow: {
     className:
       "link m-1 lg:m-2 p-2 lg:px-5 lg:py-4 border-2 border-lumi-yellow rounded-lg hover:bg-lumi-yellow transition-transform duration-200 hover:-translate-y-1",
-    activeClassName: "bg-lumi-yellow -translate-y-1",
+    activeClassName: "bg-lumi-yellow",
     inactiveClassName: "bg-lumi-white translate-y-0",
   },
   orange: {
     className:
       "link m-1 lg:m-2 p-2 lg:px-5 lg:py-4 border-2 border-lumi-orange rounded-lg hover:bg-lumi-orange hover:text-white transition-transform duration-200 hover:-translate-y-1",
-    activeClassName: "bg-lumi-orange text-white -translate-y-1",
+    activeClassName: "bg-lumi-orange text-white",
     inactiveClassName: "bg-lumi-white translate-y-0",
   },
   green: {
     className:
       "link m-1 lg:m-2 p-2 lg:px-5 lg:py-4 border-2 border-lumi-green rounded-lg hover:bg-lumi-green transition-transform duration-200 hover:-translate-y-1",
-    activeClassName: "bg-lumi-green -translate-y-1",
+    activeClassName: "bg-lumi-green",
     inactiveClassName: "bg-lumi-white translate-y-0",
   },
   red: {
     className:
       "link m-1 lg:m-2 p-2 lg:px-5 lg:py-4 border-2 border-lumi-red rounded-lg hover:bg-lumi-red hover:text-white transition-transform duration-200 hover:-translate-y-1",
-    activeClassName: "bg-lumi-red text-white -translate-y-1",
+    activeClassName: "bg-lumi-red text-white",
     inactiveClassName: "bg-lumi-white translate-y-0",
   },
 };

@@ -34,7 +34,7 @@ export default function Layout({
               style={{ "--nav-columns": Math.max(navItems.length, 1) } as React.CSSProperties}
             >
 
-              <div className="col-span-full">
+              <div className="col-span-full mb-4 lg:mb-8">
                 <Image
                   src={site.image}
                   alt={site.alt}

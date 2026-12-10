@@ -117,8 +117,8 @@ collections:
           - label: Überschrift
             name: headline
             widget: string
-            required: false
-            hint: "Optional. Leer lassen, um den Titel der Seite zu verwenden."
+            required: true
+            hint: "Wird in der Navigation als Überschrift angezeigt."
           - { label: Unterzeile, name: subheadline, widget: text, required: false, hint: "Wird in der Navigation unter der Überschrift angezeigt." }
           - label: Farbe
             name: color

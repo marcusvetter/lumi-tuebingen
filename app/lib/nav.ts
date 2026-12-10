@@ -72,7 +72,7 @@ export function getNavItems(): NavItem[] {
       return [
         {
           href: `/${slug}`,
-          headline: page.nav.headline || page.title,
+          headline: page.nav.headline,
           subheadline: page.nav.subheadline ?? "",
           ...NAV_STYLES[page.nav.color ?? "blue"],
         },

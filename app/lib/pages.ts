@@ -32,6 +32,10 @@ function validatePage(slug: string, page: PageContent): void {
     return;
   }
 
+  if (!page.nav.headline?.trim()) {
+    throw new Error(`Missing required "nav.headline" in ${file}.`);
+  }
+
   if (page.nav.show !== false && !page.nav.subheadline?.trim()) {
     throw new Error(
       `Missing required "nav.subheadline" in ${file} because the page is shown in the navigation.`

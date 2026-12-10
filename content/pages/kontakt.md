@@ -4,7 +4,7 @@ active: false
 title: Der Weg zu uns
 nav:
   show: false
-  headline: ''
+  headline: Der Weg zu uns
   subheadline: Hier erfährst du, wie du Kontakt mit uns aufnehmen kannst.
   color: yellow
 sections:

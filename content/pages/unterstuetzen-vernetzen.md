@@ -4,7 +4,7 @@ active: true
 title: Unterstützen & Vernetzen
 nav:
   show: true
-  headline: ''
+  headline: Unterstützen & Vernetzen
   subheadline: Wie ihr uns unterstützen könnt
   color: green
 sections:

@@ -4,7 +4,7 @@ active: false
 title: Der Tag im LUMI
 nav:
   show: false
-  headline: ''
+  headline: Der Tag im LUMI
   subheadline: Unser Tagesablauf & die LUMI Konzeption
   color: blue
 sections:

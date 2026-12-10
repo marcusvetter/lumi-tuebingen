@@ -56,8 +56,8 @@ export type Section = MarkdownSection | AnnouncementSection;
 export interface NavMeta {
   /** Whether the page appears in the navigation bar. Defaults to true. */
   show?: boolean;
-  /** Falls back to the page title when left empty. */
-  headline?: string;
+  /** Shown above the subheadline in the navigation bar. */
+  headline: string;
   subheadline?: string;
   color?: NavColor;
 }

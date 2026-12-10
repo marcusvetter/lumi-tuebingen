@@ -4,7 +4,7 @@ active: false
 title: Der Verein
 nav:
   show: false
-  headline: ''
+  headline: Der Verein
   subheadline: Leben mit Kindern e.V. - der Verein des LUMIs
   color: green
 sections:

@@ -81,6 +81,30 @@ singletons:
               - { label: Titel, name: title, widget: string }
               - { label: Text, name: text, widget: markdown }
 
+  - name: kontakt
+    label: Kontakt
+    file: content/kontakt.md
+    icon: mail
+    fields:
+      - { label: Titel, name: title, widget: string, required: true, hint: "Wird als Überschrift der Seite und im Tab des Browsers verwendet." }
+
+      - label: Sections
+        name: sections
+        widget: list
+        types:
+          - label: Textblock
+            name: textblock
+            widget: object
+            fields:
+              - { label: Inhalt, name: content, widget: markdown }
+          - label: Ankündigung
+            name: announcement
+            widget: object
+            fields:
+              - { label: Aktiviert, name: enabled, widget: boolean, default: false }
+              - { label: Titel, name: title, widget: string }
+              - { label: Text, name: text, widget: markdown }
+
 collections:
   - name: pages
     label: Seiten

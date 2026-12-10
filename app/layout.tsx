@@ -58,8 +58,8 @@ export default function Layout({
             <div className="w-full h-1 bg-linear-to-r from-lumi-green/70 via-lumi-red/70 to-lumi-blue/70"></div>
             <div className="py-4 grid grid-cols-1 space-y-4 lg:space-y-0 lg:grid-cols-3 place-content-between text-center">
               <div>
-                <Link href={'/'} className="font-semibold">
-                  Leben mit Kindern e.V.
+                <Link href={FIXED_PAGES.kontakt} className="font-semibold">
+                  Kontakt
                 </Link>
               </div>
               <div>

@@ -10,7 +10,7 @@ import {
  * editor has not switched off in the CMS. A switched-off page gets no HTML file
  * at all, which lets GitHub Pages answer with a real 404 instead of a page that
  * only pretends to be missing. The fixed pages are not part of this: they have
- * their own route in `app/page.tsx` and `app/impressum/page.tsx`.
+ * their own routes, listed in `FIXED_PAGES` in `content.ts`.
  */
 export function getPublishedPages(): string[] {
   return getPageSlugs().filter((slug) => {

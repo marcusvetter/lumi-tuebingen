@@ -1,5 +1,10 @@
 ---
 title: Herzlich Willkommen im LUMI - Für einen starken Start ins Leben!
+nav:
+  show: true
+  headline: Herzlich Willkommen im LUMI
+  subheadline: Für einen starken Start ins Leben!
+  color: blue
 sections:
   - type: textblock
     content: |-
@@ -13,6 +18,14 @@ sections:
       Am **14. Januar 2027** um **15:30 Uhr** laden wir alle interessierten Familien herzlich zu unserer Infoveranstaltung ein. Die Veranstaltung dauert ungefähr eine Stunde. Wir freuen uns auf einen schönen Austausch und ein erstes Kennenlernen im LUMI. 
 
       Anmeldungen bitte per Mail an Anne Martin: [leitung@lumi-tuebingen.de](mailto:leitung@lumi-tuebingen.de)
+  - type: announcement
+    enabled: false
+    title: Der Herbst ist da!
+    text: '![](/media/signal-2026-10-17-09-48-21-814.jpg)![](/media/signal-2025-11-20-084747.jpeg)'
+  - type: announcement
+    enabled: true
+    title: Advent Advent!
+    text: '![](/media/signal-2026-10-17-09-49-01-569.jpg "Advent Advent")'
   - type: announcement
     enabled: false
     title: Pädagogische Fachkraft gesucht
@@ -31,4 +44,13 @@ sections:
       - **Gebühren:** Es fallen die üblichen Betreuungsgebühren des Tübinger Raums an (siehe [hier](https://www.tuebingen.de/23417.html))
       - **Träger**: Elterninitiative LUMI – Leben mit Kindern e.V., Vereinsbeitrag: 25 Euro pro Jahr / ganze Familie 
       - **Unterstützen:** Wir freuen uns über jede kleine Spende [hier](https://www.betterplace.org/de/organisations/54892-spielgruppe-lumi-leben-mit-kindern-e-v)
+  - type: textblock
+    content: |-
+      ## Kontakt
+
+      LUMI - Leben mit Kindern e.V.\
+      Nürtingerstraße 21\
+      72074 Tübingen
+
+      E-Mail: [info@lumi-tuebingen.de](mailto:info@lumi-tuebingen.de)
 ---

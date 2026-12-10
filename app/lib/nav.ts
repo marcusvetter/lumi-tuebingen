@@ -1,4 +1,6 @@
 import {
+  FIXED_PAGES,
+  getFixedPageContent,
   getPageContent,
   type NavColor,
   type NavMeta,
@@ -59,25 +61,34 @@ const NAV_STYLES: Record<NavColor, NavStyle> = {
 
 /**
  * Which pages appear in the navigation bar, in which order and in which color.
- * All of it is read from the `nav` block in `content/pages/<slug>.md`, so
- * editors can add pages in the CMS without touching the code. Pages without a
- * nav block (e.g. the home page or the legal notice) are not part of it.
+ * The start page is always the first item; the other pages are read from the
+ * `nav` block in `content/pages/<slug>.md`, so editors can add pages in the CMS
+ * without touching the code. Pages without a nav block (e.g. the legal notice)
+ * are not part of it.
  */
 export function getNavItems(): NavItem[] {
-  return getPublishedPages()
+  const homeItem = toNavItem(FIXED_PAGES.home, getFixedPageContent("home"));
+  const pageItems = getPublishedPages()
     .map((slug) => ({ slug, page: getPageContent(slug) }))
     .sort((a, b) => navOrder(a.page) - navOrder(b.page))
     .flatMap(({ slug, page }) => {
-      if (!page.nav || page.nav.show === false) return [];
-      return [
-        {
-          href: `/${slug}`,
-          headline: page.nav.headline,
-          subheadline: page.nav.subheadline ?? "",
-          ...NAV_STYLES[page.nav.color ?? "blue"],
-        },
-      ];
+      const item = toNavItem(`/${slug}`, page);
+      return item ? [item] : [];
     });
+
+  return homeItem ? [homeItem, ...pageItems] : pageItems;
+}
+
+/** Builds a navigation item, unless the page hides itself from the navigation. */
+function toNavItem(href: string, page: PageContent): NavItem | undefined {
+  if (!page.nav || page.nav.show === false) return undefined;
+
+  return {
+    href,
+    headline: page.nav.headline,
+    subheadline: page.nav.subheadline ?? "",
+    ...NAV_STYLES[page.nav.color ?? "blue"],
+  };
 }
 
 /** The position the CMS maintains; pages without one are sorted to the end. */

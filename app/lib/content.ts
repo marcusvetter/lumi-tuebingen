@@ -31,7 +31,7 @@ export interface SiteSettings {
 }
 
 /** Slugs a page from the collection must not use. */
-const RESERVED_SLUGS = ["home", "impressum", "kontakt", "cms", "api", "_next"];
+const RESERVED_SLUGS = ["home", "impressum", "kontakt", "startseite", "cms", "api", "_next"];
 
 const SLUG_PATTERN = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 

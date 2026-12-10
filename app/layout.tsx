@@ -35,15 +35,13 @@ export default function Layout({
             >
 
               <div className="col-span-full">
-                <Link href={'/'}>
-                  <Image
-                    src={site.image}
-                    alt={site.alt}
-                    width={1092}
-                    height={100}
-                    priority
-                  />
-                </Link>
+                <Image
+                  src={site.image}
+                  alt={site.alt}
+                  width={1092}
+                  height={100}
+                  priority
+                />
               </div>
 
               <Nav items={navItems} />

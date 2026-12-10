@@ -40,6 +40,30 @@ singletons:
     fields:
       - { label: Titel, name: title, widget: string, required: true, hint: "Wird als Überschrift der Seite und im Tab des Browsers verwendet." }
 
+      - label: Navigation
+        name: nav
+        widget: object
+        required: true
+        hint: "Eintrag in der Navigationsbar. Die Startseite steht immer an erster Stelle."
+        fields:
+          - { label: In der Navigation anzeigen, name: show, widget: boolean, default: true, required: true, hint: "Wenn deaktiviert, erscheint die Startseite nicht in der Navigationsbar, bleibt aber unter ihrer Adresse erreichbar." }
+          - label: Überschrift
+            name: headline
+            widget: string
+            required: true
+            hint: "Wird in der Navigation als Überschrift angezeigt."
+          - { label: Unterzeile, name: subheadline, widget: text, required: false, hint: "Wird in der Navigation unter der Überschrift angezeigt." }
+          - label: Farbe
+            name: color
+            widget: select
+            default: blue
+            options:
+              - { label: Blau, value: blue }
+              - { label: Gelb, value: yellow }
+              - { label: Orange, value: orange }
+              - { label: Grün, value: green }
+              - { label: Rot, value: red }
+
       - label: Sections
         name: sections
         widget: list

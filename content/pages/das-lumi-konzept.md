@@ -90,4 +90,6 @@ sections:
         alt: ''
       - image: /media/signal-2026-11-26-075945.jpeg
         alt: ''
+      - image: /media/signal-2026-10-17-09-47-15-288.jpg
+        alt: ''
 ---

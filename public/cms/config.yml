@@ -100,8 +100,9 @@ collections:
       pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "Bitte nur Kleinbuchstaben, Zahlen und Bindestriche verwenden, z.B. \"ferienbetreuung\"."]
       hint: "Der Name wird zum Dateinamen und damit zur Adresse der Seite, z.B. lumi-tuebingen.de/ferienbetreuung. Nach dem Anlegen kann er nicht mehr geändert werden."
     # The title is followed by an indicator when the page is switched off, so
-    # editors can see at a glance which pages are live.
-    summary: "{{title}}{{active | default('true') | ternary('', ' (deaktiviert)')}}"
+    # editors can see at a glance which pages are live. Do not add a `default`
+    # filter: it would turn `false` into a truthy value and hide the indicator.
+    summary: "{{title}}{{active | ternary('', ' (deaktiviert)')}}"
     fields:
       - { label: Seite aktiviert, name: active, widget: boolean, default: true, required: true, hint: "Wenn deaktiviert, ist die Seite nicht erreichbar und erscheint auch nicht in der Navigation." }
 

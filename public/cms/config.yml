@@ -80,6 +80,19 @@ singletons:
               - { label: Aktiviert, name: enabled, widget: boolean, default: false }
               - { label: Titel, name: title, widget: string }
               - { label: Text, name: text, widget: markdown }
+          - label: Bilderkarussell
+            name: carousel
+            widget: object
+            fields:
+              - label: Bilder
+                name: images
+                widget: list
+                label_singular: Bild
+                required: true
+                min: 1
+                fields:
+                  - { label: Bild, name: image, widget: image, required: true }
+                  - { label: Alternativtext, name: alt, widget: string, required: false, hint: "Kurze Beschreibung für Screenreader. Leer lassen, wenn das Bild rein dekorativ ist." }
 
   - name: impressum
     label: Impressum
@@ -104,6 +117,19 @@ singletons:
               - { label: Aktiviert, name: enabled, widget: boolean, default: false }
               - { label: Titel, name: title, widget: string }
               - { label: Text, name: text, widget: markdown }
+          - label: Bilderkarussell
+            name: carousel
+            widget: object
+            fields:
+              - label: Bilder
+                name: images
+                widget: list
+                label_singular: Bild
+                required: true
+                min: 1
+                fields:
+                  - { label: Bild, name: image, widget: image, required: true }
+                  - { label: Alternativtext, name: alt, widget: string, required: false, hint: "Kurze Beschreibung für Screenreader. Leer lassen, wenn das Bild rein dekorativ ist." }
 
   - name: kontakt
     label: Kontakt
@@ -128,6 +154,19 @@ singletons:
               - { label: Aktiviert, name: enabled, widget: boolean, default: false }
               - { label: Titel, name: title, widget: string }
               - { label: Text, name: text, widget: markdown }
+          - label: Bilderkarussell
+            name: carousel
+            widget: object
+            fields:
+              - label: Bilder
+                name: images
+                widget: list
+                label_singular: Bild
+                required: true
+                min: 1
+                fields:
+                  - { label: Bild, name: image, widget: image, required: true }
+                  - { label: Alternativtext, name: alt, widget: string, required: false, hint: "Kurze Beschreibung für Screenreader. Leer lassen, wenn das Bild rein dekorativ ist." }
 
 collections:
   - name: pages
@@ -196,4 +235,17 @@ collections:
               - { label: Aktiviert, name: enabled, widget: boolean, default: false }
               - { label: Titel, name: title, widget: string }
               - { label: Text, name: text, widget: markdown }
+          - label: Bilderkarussell
+            name: carousel
+            widget: object
+            fields:
+              - label: Bilder
+                name: images
+                widget: list
+                label_singular: Bild
+                required: true
+                min: 1
+                fields:
+                  - { label: Bild, name: image, widget: image, required: true }
+                  - { label: Alternativtext, name: alt, widget: string, required: false, hint: "Kurze Beschreibung für Screenreader. Leer lassen, wenn das Bild rein dekorativ ist." }
 

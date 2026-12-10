@@ -1,4 +1,5 @@
 import Markdown, { type Components } from "react-markdown";
+import ImageCarousel from "./ImageCarousel";
 import PdfViewer from "./PdfViewer";
 import type { Section } from "../lib/content";
 
@@ -63,6 +64,9 @@ export default function PageSections({
                 <Markdown>{section.text}</Markdown>
               </div>
             );
+
+          case "carousel":
+            return <ImageCarousel key={index} images={section.images} />;
 
           default:
             return null;

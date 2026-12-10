@@ -52,7 +52,19 @@ interface AnnouncementSection {
   text: string;
 }
 
-export type Section = MarkdownSection | AnnouncementSection;
+export interface CarouselImage {
+  /** Path to the image, e.g. "/media/photo.jpg". */
+  image: string;
+  /** Description for screen readers; empty when the image is decorative. */
+  alt?: string;
+}
+
+interface CarouselSection {
+  type: "carousel";
+  images: CarouselImage[];
+}
+
+export type Section = MarkdownSection | AnnouncementSection | CarouselSection;
 
 export interface NavMeta {
   /** Whether the page appears in the navigation bar. Defaults to true. */

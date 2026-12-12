@@ -83,9 +83,9 @@ sections:
   - type: carousel
     images:
       - image: /media/IMG_9621.jpg
-        alt: ''
+        alt: Gruppenraum
       - image: /media/IMG_9622.jpg
-        alt: ''
+        alt: Gruppenraum
       - image: /media/signal-2026-11-26-075945.jpeg
-        alt: ''
+        alt: Schlafraum
 ---
